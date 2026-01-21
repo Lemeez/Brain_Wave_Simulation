@@ -1,2 +1,10 @@
-# Brain_Wave_Simulation
-Simulate brain waves in Python to explore neural oscillations and understand how rhythmic activity emerges in the brain
+# Alpha Brain Wave Simulation
+
+## Overview
+This project simulates alpha brain oscillations observed in EEG signals.
+
+## Neuroscience Context
+Alpha waves (8–12 Hz) are associated with relaxed wakefulness.
+
+## Output
+A sinusoidal waveform representing neural oscillations.
